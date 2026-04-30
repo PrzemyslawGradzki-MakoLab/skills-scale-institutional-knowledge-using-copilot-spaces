@@ -23,4 +23,8 @@ Quality assurance is embedded throughout delivery and release. Development pract
 | [Risks & Communication](octoacme-risks-and-communication.md) | Risk register, escalation path, and stakeholder communication cadence |
 | [Release & Deployment](octoacme-release-and-deployment.md) | Release checklist, rollback/incident playbook, and announcements |
 | [Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md) | Retro format, action items, and process improvement tracking |
-| [Roles & Personas](octoacme-roles-and-personas.md) | PM, PdM, Developer, QA, Stakeholder responsibilities and expectations |
+| [Roles & Personas](octoacme-roles-and-personas.md) | PM, PdM, Developer, QA, Stakeholder, UX/UI Designer, Scrum Master, Solution Architect, Business Analyst, Tech Lead responsibilities and expectations |
+| [RACI Matrix Template](octoacme-raci-matrix-template.md) | Ownership matrix template mapping roles to lifecycle activities |
+| [Handoff Checklist](octoacme-handoff-checklist.md) | Phase-transition checklists for PdM→PM, PM/PdM→Engineering, Engineering→QA, and QA→Release |
+| [Decision Log Template](octoacme-decision-log-template.md) | Template for logging and tracking significant project decisions |
+| [Definition of Ready / Done](octoacme-definition-of-ready-done.md) | Shared criteria for sprint readiness and completion of backlog items |
