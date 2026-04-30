@@ -16,6 +16,7 @@ Standardize how OctoAcme releases features to production to reduce risk and impr
 - Smoke tests prepared
 
 ## Deployment Checklist
+- [ ] [QA / Engineering → Release Handoff Checklist](octoacme-handoff-checklist.md) completed
 - [ ] Deployment window scheduled (if needed)
 - [ ] Backup or snapshot (if applicable)
 - [ ] Deploy to staging and run smoke tests

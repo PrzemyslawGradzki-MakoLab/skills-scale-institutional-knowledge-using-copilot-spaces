@@ -13,6 +13,8 @@ Maintain a simple table with:
 - Mitigation plan
 - Status
 
+See the [Decision Log Template](octoacme-decision-log-template.md) for logging significant decisions that carry risk trade-offs.
+
 ## Risk Lifecycle
 - Identify: during planning and ongoing execution
 - Assess: estimate impact and likelihood

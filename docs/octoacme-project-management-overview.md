@@ -18,14 +18,22 @@ Applies to all cross-functional projects that deliver product features, services
 - Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
 - Developers: implement features, collaborate on design and testability.
 - QA/Testing: validate quality and acceptance criteria.
+- UX/UI Designer: designs user interfaces and ensures usability.
+- Business Analyst: translates business needs into requirements and acceptance criteria.
+- Scrum Master / Agile Coach: facilitates agile ceremonies and removes impediments.
+- Solution Architect: owns technical architecture and key design decisions.
+- Tech Lead / Engineering Manager: provides day-to-day technical leadership.
 - Stakeholders: provide inputs and approvals.
+
+See [Roles & Personas](octoacme-roles-and-personas.md) for full descriptions and a [RACI Matrix Template](octoacme-raci-matrix-template.md) for role-to-activity ownership.
 
 ## Key Artifacts
 - Project Charter / One-pager
 - Roadmap and Release Plan
 - Sprint/Iteration Backlog
-- Acceptance Criteria & Definition of Done
-- Risk Register
+- Acceptance Criteria & [Definition of Done](octoacme-definition-of-ready-done.md)
+- Risk Register and [Decision Log](octoacme-decision-log-template.md)
+- [RACI Matrix](octoacme-raci-matrix-template.md)
 - Retrospective notes and action items
 
 ## Lifecycle (high-level)
